@@ -102,6 +102,7 @@ Skills and prompt packs for Claude Code, Codex, Cursor and other coding agents.
 - [Vireo](https://github.com/albertshiney/higgsfieldclone) - Hosted studio for every model the API exposes, with magic-link sign-in and Stripe credits.
 - [UGC Dashboard](https://github.com/harshith-vaddiparthy/UGC-dashboard) - Visual workflow dashboard for AI UGC videos on Higgsfield and OpenAI.
 - [CreatorOS Studio](https://github.com/thePloggy/CreatorOS-Studio) - Local creator studio that combines Higgsfield with ComfyUI.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ## Integrations
 
